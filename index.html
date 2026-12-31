@@ -1,0 +1,1036 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b13">
+<meta name="description" content="Hallstar TV brings live channels, sports, movies and shows to your favourite screens.">
+
+<title>Hallstar TV | Entertainment, Elevated</title>
+
+<style>
+:root {
+  --bg: #080b13;
+  --gold: #e8b64d;
+  --gold2: #ffdf91;
+  --white: #f7f8fb;
+  --muted: #aab3c2;
+  --line: rgba(255,255,255,.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--white);
+  font: 16px/1.6 Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wrap {
+  width: min(1160px, calc(100% - 42px));
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(8,11,19,.95);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  width: 205px;
+  height: 68px;
+  overflow: hidden;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  color: #d2d8e2;
+  font-size: .92rem;
+}
+
+/* BUTTONS */
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 20px;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--gold2),
+    var(--gold)
+  );
+  color: #15120a;
+  font-weight: 850;
+  transition: .2s;
+  border: none;
+  cursor: pointer;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.cta.ghost {
+  background: rgba(255,255,255,.045);
+  color: white;
+  border: 1px solid rgba(255,255,255,.18);
+}
+
+/* HERO SECTION */
+
+.hero {
+  padding: 90px 0 76px;
+  background:
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(71,113,173,.23),
+      transparent 36%
+    ),
+    radial-gradient(
+      ellipse at 58% 100%,
+      rgba(232,182,77,.10),
+      transparent 40%
+    ),
+    linear-gradient(
+      120deg,
+      #0a0e18,
+      #0b1422 58%,
+      #111827
+    );
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.kicker {
+  color: var(--gold2);
+  font-size: .76rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  font-weight: 850;
+}
+
+h1 {
+  font-size: clamp(2.8rem,6vw,5.4rem);
+  line-height: 1.01;
+  letter-spacing: -.055em;
+  margin: 19px 0 20px;
+}
+
+h1 em {
+  font-style: normal;
+  color: var(--gold);
+}
+
+.lead {
+  font-size: 1.1rem;
+  color: #c0c9d6;
+  max-width: 590px;
+  margin-bottom: 29px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+/* HERO VISUAL */
+
+.visual {
+  min-height: 390px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.screen {
+  width: min(100%,440px);
+  aspect-ratio: 1.18;
+  border-radius: 23px;
+  border: 1px solid rgba(255,255,255,.18);
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,.12),
+    rgba(255,255,255,.025)
+  );
+  box-shadow: 0 30px 90px rgba(0,0,0,.45);
+  padding: 15px;
+  transform: rotate(2deg);
+}
+
+.screen-inner {
+  height: 100%;
+  border-radius: 15px;
+  position: relative;
+  background: linear-gradient(
+    145deg,
+    #18263b,
+    #101827 52%,
+    #4a3519
+  );
+  overflow: hidden;
+}
+
+.screen-inner:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 70% 25%,
+      rgba(255,221,145,.4),
+      transparent 23%
+    ),
+    linear-gradient(
+      135deg,
+      transparent 35%,
+      rgba(0,0,0,.65)
+    );
+}
+
+.screen-copy {
+  position: absolute;
+  left: 25px;
+  right: 25px;
+  bottom: 24px;
+}
+
+.screen-copy small {
+  color: var(--gold2);
+  font-weight: 800;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.screen-copy strong {
+  display: block;
+  font-size: 2.7rem;
+  line-height: 1.04;
+  margin-top: 8px;
+}
+
+.screen-tag {
+  position: absolute;
+  top: 23px;
+  left: 23px;
+  background: rgba(7,10,16,.4);
+  padding: 7px 11px;
+  border-radius: 30px;
+  font-size: .75rem;
+}
+
+.float-card {
+  position: absolute;
+  right: -3px;
+  bottom: 23px;
+  padding: 15px 18px;
+  border-radius: 13px;
+  background: #f5f1e7;
+  color: #161616;
+  box-shadow: 0 15px 45px rgba(0,0,0,.35);
+}
+
+.float-card b {
+  display: block;
+  font-size: 1.35rem;
+}
+
+.float-card span {
+  font-size: .76rem;
+  color: #5d5b55;
+}
+
+/* STATISTICS */
+
+.metrics {
+  margin-top: 55px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 12px;
+  max-width: 760px;
+}
+
+.metric {
+  padding: 17px 19px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(12,18,29,.7);
+}
+
+.metric b {
+  display: block;
+  font-size: 1.65rem;
+  color: var(--gold2);
+}
+
+.metric span {
+  font-size: .82rem;
+  color: var(--muted);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 82px 0;
+}
+
+.heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 39px;
+}
+
+.heading h2 {
+  font-size: clamp(2rem,4vw,3.15rem);
+  letter-spacing: -.035em;
+  line-height: 1.1;
+  margin: 13px 0;
+}
+
+.heading p {
+  color: var(--muted);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+
+.tile {
+  padding: 27px;
+  border-radius: 17px;
+  border: 1px solid var(--line);
+  background: linear-gradient(
+    145deg,
+    #151f30,
+    #0d1420
+  );
+}
+
+.tile-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: rgba(232,182,77,.12);
+  color: var(--gold2);
+  font-size: 1.35rem;
+}
+
+.tile h3 {
+  margin: 18px 0 6px;
+}
+
+.tile p {
+  color: var(--muted);
+  font-size: .94rem;
+}
+
+/* DEVICES */
+
+.devices {
+  background: linear-gradient(
+    180deg,
+    #0d1420,
+    #0a0f19
+  );
+  border-block: 1px solid var(--line);
+}
+
+.device-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.device {
+  padding: 12px 19px;
+  border: 1px solid rgba(255,255,255,.13);
+  background: rgba(255,255,255,.04);
+  border-radius: 11px;
+  color: #e4e8ef;
+}
+
+.adult {
+  max-width: 760px;
+  margin: 27px auto 0;
+  text-align: center;
+  color: #8994a5;
+  font-size: .84rem;
+}
+
+/* ENQUIRY FORM */
+
+.enquiry {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.enquiry h2 {
+  font-size: clamp(2.1rem,4vw,3.2rem);
+  line-height: 1.08;
+  margin: 14px 0;
+}
+
+.enquiry-copy p {
+  color: var(--muted);
+}
+
+.note {
+  margin-top: 25px;
+  padding: 17px 19px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 12px 12px 0;
+  background: rgba(232,182,77,.07);
+}
+
+.note strong {
+  color: var(--gold2);
+}
+
+form {
+  padding: 29px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: linear-gradient(
+    145deg,
+    #151e2d,
+    #0d1420
+  );
+  box-shadow: 0 20px 55px rgba(0,0,0,.2);
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: 700;
+  font-size: .88rem;
+}
+
+input,
+select {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: #090f19;
+  color: white;
+  font: inherit;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--gold);
+}
+
+.fine {
+  font-size: .78rem;
+  color: #8792a3;
+  margin-top: 12px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 17px;
+  border-radius: 40px;
+  background: #1ebd65;
+  color: white;
+  font-weight: 800;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 25px 0;
+  color: #8490a0;
+  font-size: .83rem;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width:800px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .visual {
+    min-height: 300px;
+  }
+
+  .tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .links {
+    gap: 12px;
+  }
+
+  .links > a:not(.cta) {
+    display: none;
+  }
+
+  .logo {
+    width: 170px;
+    height: 62px;
+  }
+
+  .hero {
+    padding: 68px 0 60px;
+  }
+
+  section {
+    padding: 64px 0;
+  }
+}
+
+@media(max-width:480px) {
+  .wrap {
+    width: calc(100% - 30px);
+  }
+
+  .nav {
+    height: 70px;
+  }
+
+  .logo {
+    width: 150px;
+    height: 55px;
+  }
+
+  .metrics {
+    grid-template-columns: 1fr;
+    margin-top: 35px;
+  }
+
+  .visual {
+    min-height: 260px;
+  }
+
+  .hero-actions .cta {
+    width: 100%;
+  }
+
+  .whatsapp {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  form {
+    padding: 21px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+
+    <a class="logo" href="#home">
+      <img
+        src="hallstar-logo-transparent.png"
+        alt="Hallstar TV logo">
+    </a>
+
+    <nav class="links">
+      <a href="#experience">Experience</a>
+      <a href="#devices">Devices</a>
+      <a class="cta" href="#enquire">Get started ↗</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="wrap">
+
+  <div class="hero-grid">
+
+    <div>
+      <div class="kicker">
+        A world of entertainment
+      </div>
+
+      <h1>
+        Your screen.<br>
+        <em>Your entertainment.</em>
+      </h1>
+
+      <p class="lead">
+        Discover live television, big-match action,
+        movies and shows in one convenient
+        entertainment experience with Hallstar TV.
+      </p>
+
+      <div class="hero-actions">
+        <a class="cta" href="#enquire">
+          Explore Hallstar TV →
+        </a>
+
+        <a class="cta ghost"
+           href="https://wa.me/18768386902"
+           target="_blank"
+           rel="noopener">
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="visual" aria-hidden="true">
+
+      <div class="screen">
+        <div class="screen-inner">
+
+          <span class="screen-tag">
+            HALLSTAR ORIGINAL EXPERIENCE
+          </span>
+
+          <div class="screen-copy">
+            <small>Entertainment, elevated</small>
+            <strong>
+              Press play<br>on more.
+            </strong>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="float-card">
+        <b>HD + 4K</b>
+        <span>Picture quality options</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="metrics">
+
+    <div class="metric">
+      <b>30,000+</b>
+      <span>Live channels, including sports</span>
+    </div>
+
+    <div class="metric">
+      <b>17,000+</b>
+      <span>Movies and shows</span>
+    </div>
+
+    <div class="metric">
+      <b>HD &amp; 4K</b>
+      <span>Available on supported content</span>
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<div class="wrap">
+
+  <div class="heading">
+    <div class="kicker">Made for what you love</div>
+
+    <h2>
+      More choice. More ways to enjoy.
+    </h2>
+
+    <p>
+      Move from live events to movie nights and
+      your favourite shows with an entertainment
+      experience built around your screen.
+    </p>
+  </div>
+
+  <div class="tiles">
+
+    <article class="tile">
+      <div class="tile-icon">▣</div>
+      <h3>Live TV &amp; sports</h3>
+      <p>
+        Explore a broad line-up of live channels,
+        sports coverage and international favourites.
+      </p>
+    </article>
+
+    <article class="tile">
+      <div class="tile-icon">▶</div>
+      <h3>Movies &amp; shows</h3>
+      <p>
+        Find something for movie night, a quick
+        break or a full series session.
+      </p>
+    </article>
+
+    <article class="tile">
+      <div class="tile-icon">✦</div>
+      <h3>HD &amp; 4K options</h3>
+      <p>
+        Enjoy supported programming in crisp
+        high definition and 4K where available.
+      </p>
+    </article>
+
+  </div>
+
+</div>
+</section>
+
+<!-- DEVICES -->
+<section class="devices" id="devices">
+<div class="wrap">
+
+  <div class="heading">
+
+    <div class="kicker">
+      Your entertainment goes with you
+    </div>
+
+    <h2>
+      One service. Your favourite screens.
+    </h2>
+
+    <p>
+      Watch on a compatible device at home
+      or while you are on the move.
+    </p>
+
+    <div class="device-grid">
+      <span class="device">Smart TVs</span>
+      <span class="device">Android TV</span>
+      <span class="device">Firestick</span>
+      <span class="device">Phones &amp; tablets</span>
+      <span class="device">Computers</span>
+    </div>
+
+    <p class="adult">
+      An optional 18+ adult-content section may be
+      available. Access is intended strictly for
+      adults aged 18 and over; use appropriate
+      parental controls on shared devices.
+    </p>
+
+  </div>
+
+</div>
+</section>
+
+<!-- ENQUIRY -->
+<section id="enquire">
+<div class="wrap enquiry">
+
+  <div class="enquiry-copy">
+
+    <div class="kicker">
+      Start with a quick enquiry
+    </div>
+
+    <h2>
+      Ready to discover Hallstar TV?
+    </h2>
+
+    <p>
+      Tell us a little about yourself and the
+      device you want to use. We’ll get back
+      to you with the next steps.
+    </p>
+
+    <div class="note">
+      <strong>Prefer a quick conversation?</strong>
+      <br>
+      Use the WhatsApp button to message
+      our team directly.
+    </div>
+
+  </div>
+
+  <!-- CUSTOMER ENQUIRY FORM -->
+  <form id="enquiryForm">
+
+    <label for="name">Full name</label>
+
+    <input
+      id="name"
+      name="name"
+      type="text"
+      placeholder="Enter your name"
+      autocomplete="name"
+      required>
+
+    <label for="email">Email address</label>
+
+    <input
+      id="email"
+      name="email"
+      type="email"
+      placeholder="you@example.com"
+      autocomplete="email"
+      required>
+
+    <label for="device">
+      Which device will you use?
+    </label>
+
+    <select id="device" name="device" required>
+
+      <option value="" selected disabled>
+        Select your device
+      </option>
+
+      <option>Smart TV</option>
+      <option>Android TV / TV Box</option>
+      <option>Amazon Firestick</option>
+      <option>Android phone</option>
+      <option>iPhone / iPad</option>
+      <option>Computer / Laptop</option>
+      <option>Other / Not sure</option>
+
+    </select>
+
+    <button
+      class="cta"
+      id="submitButton"
+      type="submit"
+      style="width:100%">
+
+      Send enquiry →
+
+    </button>
+
+    <p
+      id="formStatus"
+      class="fine"
+      role="status"
+      aria-live="polite">
+
+      Your details will only be used to
+      respond to your enquiry.
+
+    </p>
+
+  </form>
+
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+<div class="wrap foot">
+
+  <span>
+    © <span id="year"></span>
+    Hallstar TV. All rights reserved.
+  </span>
+
+  <span>Entertainment, elevated.</span>
+
+</div>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a
+  class="whatsapp"
+  href="https://wa.me/18768386902"
+  target="_blank"
+  rel="noopener"
+  aria-label="Chat with Hallstar TV on WhatsApp">
+
+  <span>☏</span>
+  <span>WhatsApp us</span>
+
+</a>
+
+<!-- JAVASCRIPT -->
+<script>
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+const enquiryForm =
+  document.getElementById('enquiryForm');
+
+const formStatus =
+  document.getElementById('formStatus');
+
+const submitButton =
+  document.getElementById('submitButton');
+
+
+enquiryForm.addEventListener('submit', function(event) {
+
+  event.preventDefault();
+
+  const name =
+    document.getElementById('name').value.trim();
+
+  const email =
+    document.getElementById('email').value.trim();
+
+  const device =
+    document.getElementById('device').value;
+
+
+  // VALIDATE CUSTOMER DETAILS
+
+  if (!name || !email || !device) {
+
+    formStatus.textContent =
+      'Please complete all fields.';
+
+    formStatus.style.color = '#ffbd9d';
+
+    return;
+  }
+
+
+  if (!document.getElementById('email').checkValidity()) {
+
+    formStatus.textContent =
+      'Please enter a valid email address.';
+
+    formStatus.style.color = '#ffbd9d';
+
+    return;
+  }
+
+
+  // PREPARE EMAIL
+
+  const subject =
+    'New Hallstar TV Website Enquiry';
+
+  const body = [
+
+    'Hello Hallstar TV,',
+
+    '',
+
+    'I am interested in learning more about your service. Please contact me with more information.',
+
+    '',
+
+    'My details:',
+
+    'Name: ' + name,
+
+    'Email: ' + email,
+
+    'Device: ' + device,
+
+    '',
+
+    'Thank you.'
+
+  ].join('\n');
+
+
+  // OPEN CUSTOMER EMAIL APPLICATION
+
+  const mailto =
+    'mailto:hallstartv27@gmail.com' +
+    '?subject=' + encodeURIComponent(subject) +
+    '&body=' + encodeURIComponent(body);
+
+
+  formStatus.textContent =
+    'Your email application is opening. Review your enquiry and press Send.';
+
+  formStatus.style.color = '#8de0a9';
+
+  submitButton.textContent = 'Opening email app →';
+
+  window.location.href = mailto;
+
+});
+
+</script>
+
+</body>
+</html>
