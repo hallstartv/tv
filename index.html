@@ -597,6 +597,90 @@ footer {
     padding: 21px;
   }
 }
+  
+/* PRICING SECTION */
+
+.pricing {
+  background: linear-gradient(180deg, #080b13, #101827);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.price-card {
+  position: relative;
+  padding: 28px 22px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #151f30, #0d1420);
+  text-align: center;
+}
+
+.price-card.featured {
+  border: 1px solid var(--gold);
+  background: linear-gradient(145deg, #29251b, #111827);
+  transform: translateY(-8px);
+}
+
+.price-card h3 {
+  margin: 5px 0;
+  font-size: 1.2rem;
+}
+
+.price-card .duration {
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.price-card .amount {
+  font-size: 2rem;
+  font-weight: 850;
+  color: var(--gold2);
+  margin: 20px 0 5px;
+}
+
+.price-card .monthly {
+  color: var(--muted);
+  font-size: .82rem;
+  margin-bottom: 22px;
+}
+
+.price-card .cta {
+  width: 100%;
+}
+
+.price-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: rgba(232,182,77,.15);
+  color: var(--gold2);
+  font-size: .72rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+@media(max-width:900px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width:480px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .price-card.featured {
+    transform: none;
+  }
+}
+
 </style>
 </head>
 
@@ -614,6 +698,7 @@ footer {
 
     <nav class="links">
       <a href="#experience">Experience</a>
+      <a href="#pricing">Pricing</a>
       <a href="#devices">Devices</a>
       <a class="cta" href="#enquire">Get started ↗</a>
     </nav>
@@ -760,6 +845,63 @@ footer {
 
 </div>
 </section>
+  
+<!-- PRICING SECTION -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+
+    <div class="heading">
+      <div class="kicker">Simple and flexible subscriptions</div>
+
+      <h2>Entertainment on your terms.</h2>
+
+      <p>
+        Choose the subscription that works best for you.
+        Enjoy more savings when you subscribe for longer.
+      </p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <article class="price-card">
+        <h3>1 Month</h3>
+        <div class="duration">Monthly subscription</div>
+        <div class="amount">J$2,500</div>
+        <div class="monthly">J$2,500 per month</div>
+        <a href="#enquire" class="cta">Get started →</a>
+      </article>
+
+      <article class="price-card">
+        <h3>3 Months</h3>
+        <div class="duration">Quarterly subscription</div>
+        <div class="amount">J$6,500</div>
+        <div class="monthly">J$2,167 per month</div>
+        <a href="#enquire" class="cta">Get started →</a>
+      </article>
+
+      <article class="price-card featured">
+        <span class="price-badge">POPULAR CHOICE</span>
+        <h3>6 Months</h3>
+        <div class="duration">Half-year subscription</div>
+        <div class="amount">J$12,000</div>
+        <div class="monthly">J$2,000 per month</div>
+        <a href="#enquire" class="cta">Get started →</a>
+      </article>
+
+      <article class="price-card">
+        <span class="price-badge">BEST VALUE</span>
+        <h3>12 Months</h3>
+        <div class="duration">Annual subscription</div>
+        <div class="amount">J$20,000</div>
+        <div class="monthly">J$1,667 per month</div>
+        <a href="#enquire" class="cta">Get started →</a>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
 
 <!-- DEVICES -->
 <section class="devices" id="devices">
