@@ -964,68 +964,52 @@ footer {
   </div>
 
   <!-- CUSTOMER ENQUIRY FORM -->
-  <form id="enquiryForm">
 
-    <label for="name">Full name</label>
+<form id="enquiryForm">
 
-    <input
-      id="name"
-      name="name"
-      type="text"
-      placeholder="Enter your name"
-      autocomplete="name"
-      required>
+  <label for="name">Full name</label>
+  <input
+    id="name"
+    type="text"
+    placeholder="Enter your name"
+    required>
 
-    <label for="email">Email address</label>
+  <label for="email">Email address</label>
+  <input
+    id="email"
+    type="email"
+    placeholder="you@example.com"
+    required>
 
-    <input
-      id="email"
-      name="email"
-      type="email"
-      placeholder="you@example.com"
-      autocomplete="email"
-      required>
+  <label for="country">Country</label>
+  <input
+    id="country"
+    type="text"
+    placeholder="Enter your country"
+    autocomplete="country-name"
+    required>
 
-    <label for="device">
-      Which device will you use?
-    </label>
+  <label for="device">Which device will you use?</label>
+  <select id="device" required>
+    <option value="" disabled selected>Select your device</option>
+    <option>Smart TV</option>
+    <option>Android TV / TV Box</option>
+    <option>Amazon Firestick</option>
+    <option>Android phone</option>
+    <option>iPhone / iPad</option>
+    <option>Other / Not sure</option>
+  </select>
 
-    <select id="device" name="device" required>
+  <button class="cta" type="submit">
+    Send Enquiry →
+  </button>
 
-      <option value="" selected disabled>
-        Select your device
-      </option>
+  <p id="formStatus" aria-live="polite">
+    Your details will only be used to respond to your enquiry.
+  </p>
 
-      <option>Smart TV</option>
-      <option>Android TV / TV Box</option>
-      <option>Amazon Firestick</option>
-      <option>Android phone</option>
-      <option>iPhone / iPad</option>
+</form>
 
-    </select>
-
-    <button
-      class="cta"
-      id="submitButton"
-      type="submit"
-      style="width:100%">
-
-      Start Free Trial →
-
-    </button>
-
-    <p
-      id="formStatus"
-      class="fine"
-      role="status"
-      aria-live="polite">
-
-      Your details will only be used to
-      respond to your enquiry.
-
-    </p>
-
-  </form>
 
 </div>
 </section>
